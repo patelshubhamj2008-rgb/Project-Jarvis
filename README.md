@@ -154,6 +154,12 @@ SPEAK_ERRORS = True
 - Wake word detection works by transcribing short audio clips, so it is simple but slightly slow.
 - Wikipedia answers work for facts about people, places and things, not for news, weather or opinions.
 
+## Code Documentation
+
+- I have created a separate PDF explaining the complete
+code of Project Jarvis, including how each part works.
+[Click here to read the complete code explanation](PROJECT%20JARVIS%20-%20CODE%20EXPLAINATION.pdf)
+
 ## Roadmap
 
 - [ ] Open desktop apps (Notepad, Chrome) with `os.startfile` or `subprocess`
